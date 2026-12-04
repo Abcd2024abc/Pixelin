@@ -31,7 +31,7 @@ Importing Aseprite files and exporting GIFs or sprite sheets are not currently s
 
 ## Build and Run
 
-For a prebuilt version, check this repository's **Releases** page if one is available.
+For a prebuilt version, check this repository's **[Releases](https://github.com/Abcd2024abc/Pixelin)**.
 
 Device requirement: Android 7.0 (API 24) or later.
 
