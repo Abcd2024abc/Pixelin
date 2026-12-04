@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<themes>
+
+    <theme
+        id="dark"
+        dark="true"
+        background="#14161A"
+        surface="#1D2127"
+        surfaceVariant="#262B33"
+        onSurface="#E6E9EF"
+        onSurfaceDim="#9AA1AC"
+        border="#333A44"
+        accent="#66E0C8"
+        danger="#E06C75"
+        canvasBackdrop="#0E1015"
+        checker1="#2A2E38"
+        checker2="#23262E"
+        solid="#1B1F27" />
+
+    <theme
+        id="light"
+        dark="false"
+        background="#F2F4F7"
+        surface="#FFFFFF"
+        surfaceVariant="#f8fafd"
+        onSurface="#1B1E23"
+        onSurfaceDim="#5B626C"
+        border="#CBD2DA"
+        accent="#11A88C"
+        danger="#C0392B"
+        canvasBackdrop="#DDE2E9"
+        checker1="#FFFFFF"
+        checker2="#E3E7EC"
+        solid="#FFFFFF" />
+
+    <theme
+        id="midnight"
+        dark="true"
+        background="#0B0E14"
+        surface="#121821"
+        surfaceVariant="#1A2230"
+        onSurface="#DCE3EF"
+        onSurfaceDim="#8A94A6"
+        border="#263041"
+        accent="#7AA2F7"
+        danger="#F07178"
+        canvasBackdrop="#070A0F"
+        checker1="#1B2230"
+        checker2="#141A26"
+        solid="#0E131B" />
+
+    <theme
+        id="paper"
+        dark="false"
+        background="#000000"
+        surface="#FFFDF6"
+        surfaceVariant="#f1ebde"
+        onSurface="#2B2A26"
+        onSurfaceDim="#6B6459"
+        border="#D5CCB8"
+        accent="#B4693A"
+        danger="#B33A3A"
+        canvasBackdrop="#E7E0CE"
+        checker1="#FFFDF6"
+        checker2="#F0EADA"
+        solid="#FFFDF6" />
+
+    <theme
+        id="sepia"
+        dark="false"
+        background="#EDE4D3"
+        surface="#F8F2E4"
+        surfaceVariant="#efe7d9"
+        onSurface="#3A3227"
+        onSurfaceDim="#6E6353"
+        border="#CFC1A8"
+        accent="#9A6B3F"
+        danger="#B03A3A"
+        canvasBackdrop="#DED3BE"
+        checker1="#F8F2E4"
+        checker2="#E7DCC6"
+        solid="#F8F2E4" />
+
+</themes>

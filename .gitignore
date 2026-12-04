@@ -1,0 +1,22 @@
+# Build output
+build/
+/dist/
+
+# Gradle / Kotlin incremental caches
+.gradle/
+.kotlin/
+
+# IDE
+.idea/
+*.iml
+
+# Local environment (SDK path, signing)
+/local.properties
+/signing.properties
+/.signing/
+/tools/
+
+# Generated / local-only artifacts
+/shots/
+/perf/
+/docs/test_docs/
