@@ -61,8 +61,8 @@ macOS / Linux 使用 `./gradlew` 替代 `.\gradlew.bat`。
 
 ## 问题与解答
 
-如果您发现了问题，可以[提交BUG](https://github.com/Abcd2024abc/Pixelin/issues/new?q=is%3Aissue+state%3Aopen)。
-或者您对于功能存在建议也可以[提交功能](https://github.com/Abcd2024abc/Pixelin/issues/new?q=is%3Aissue+state%3Aopen)。
+如果您发现了问题，可以[提交BUG](https://github.com/Abcd2024abc/Pixelin/issues/new)。
+或者您对于功能存在建议也可以[提交功能](https://github.com/Abcd2024abc/Pixelin/issues/new)。
 
 ## 相关文档
 
