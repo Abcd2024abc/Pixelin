@@ -31,7 +31,7 @@ Pixelin 是一款面向 Android 的像素画编辑器，提供像素绘图、图
 
 ## 构建与运行
 
-如果您想获取最新版本，请访问[项目仓库](https://github.com/Abcd2024abc/Pixelin)。
+如果您想获取最新版本，请访问[项目仓库](https://github.com/Abcd2024abc/Pixelin/releases)。
 
 设备要求：Android 7.0或更高版本。
 

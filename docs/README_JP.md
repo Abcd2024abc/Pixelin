@@ -31,7 +31,7 @@ Aseprite ファイルの読み込み、GIF やスプライトシートの書き�
 
 ## ビルドと実行
 
-ビルド済みバージョンが公開されている場合は、このリポジトリの **[Releases](https://github.com/Abcd2024abc/Pixelin)**。
+ビルド済みバージョンが公開されている場合は、このリポジトリの **[Releases](https://github.com/Abcd2024abc/Pixelin/releases)**。
 
 動作要件：Android 7.0（API 24）以降。
 
