@@ -79,12 +79,12 @@ object AboutTexts {
         AboutContent.ID_DEVELOPER -> {
             val mail = AboutContent.CONTACT_EMAIL
             pick(
-                "Pixelin 由个人开发者独立设计与编写，使用 Kotlin + Jetpack Compose 实现，不依赖任何在线服务。\n" +
-                    "问题反馈与功能建议：$mail",
-                "Pixelin is designed and written by an individual developer in Kotlin + Jetpack Compose, " +
-                    "with no online services involved.\nFeedback: $mail",
-                "Pixelin は個人開発者が Kotlin + Jetpack Compose で設計・実装しています。オンラインサービスは使いません。\n" +
-                    "フィードバック：$mail",
+                "Pixelin 由Glin独立设计与编写，使用 Kotlin + Jetpack Compose 实现，不依赖任何在线服务。\n" +
+                    "问题反馈与功能建议请访问GitHub仓库。",
+                "Pixelin is designed and written by Glin in Kotlin + Jetpack Compose, " +
+                    "with no online services involved.\nFeedback and feature requests are welcome on GitHub.",
+                "Pixelin はGlinが Kotlin + Jetpack Compose で設計・実装しています。オンラインサービスは使いません。\n" +
+                    "フィードバックや機能リクエストは GitHub で受け付けています。",
             )
         }
 

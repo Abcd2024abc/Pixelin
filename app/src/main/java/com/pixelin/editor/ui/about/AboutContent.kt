@@ -10,7 +10,7 @@ object AboutContent {
     val iconRes: Int = R.drawable.ic_launcher
     val versionName: String = BuildConfig.VERSION_NAME
     val versionCode: Int = BuildConfig.VERSION_CODE
-    const val CONTACT_EMAIL: String = "feedback@example.com"
+    const val CONTACT_EMAIL: String = "NO_CONTACT_EMAIL"
     const val ID_DEVELOPER = "developer"
     const val ID_STATEMENT = "statement"
     const val ID_LICENSE = "license"
@@ -33,6 +33,6 @@ object AboutContent {
         Section(ID_STATEMENT, Target.EXPAND),
         Section(ID_LICENSE, Target.APP_LICENSE),
         Section(ID_THIRD_PARTY, Target.THIRD_PARTY),
-        Section(ID_DONATE, Target.EXPAND),
+        // Section(ID_DONATE, Target.EXPAND),
     )
 }
