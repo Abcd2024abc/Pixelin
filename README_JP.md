@@ -1,7 +1,7 @@
 # Pixelin
 
 <p align="left">
-  <a href="../README.md">English</a> ｜ 
+  <a href="README.md">English</a> ｜ 
   <a href="README_CN.md">简体中文</a> ｜ 
   <strong>日本語</strong>
 </p>
@@ -70,4 +70,4 @@ Gradle Wrapper 9.9.2 と Android Gradle Plugin 9.5.1 を使用しています。
 
 ## 関連ドキュメント
 
-- [ツールドキュメント](TOOL_DOSC_JP.md)
+- [ツールドキュメント](docs/TOOL_DOSC_JP.md)

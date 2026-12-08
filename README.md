@@ -1,8 +1,8 @@
 # Pixelin
 
 <p align="left">
-  <a href="docs/README_CN.md">简体中文</a> ｜ 
-  <a href="docs/README_JP.md">日本語</a> ｜ 
+  <a href="README_CN.md">简体中文</a> ｜ 
+  <a href="README_JP.md">日本語</a> ｜ 
   <strong>English</strong>
 </p>
 

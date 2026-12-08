@@ -1,7 +1,7 @@
 # Pixelin
 
 <p align="left">
-  <a href="../README.md">English</a> ｜ 
+  <a href="README.md">English</a> ｜ 
   <a href="README_JP.md">日本語</a>
   ｜ <strong>简体中文</strong>
 </p>
@@ -66,4 +66,4 @@ macOS / Linux 使用 `./gradlew` 替代 `.\gradlew.bat`。
 
 ## 相关文档
 
-- [工具说明文档](TOOL_DOSC_CN.md)
+- [工具说明文档](docs/TOOL_DOSC_CN.md)
